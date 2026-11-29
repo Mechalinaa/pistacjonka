@@ -227,3 +227,7 @@ dodawanie, edycja, usuwanie, oznaczanie i cofanie wykonania; import (z walidacj�
 - Brak trybu ciemnego: celowo trzymamy się kremowej, „cukierniczej” estetyki.
 - Grafiki pistacjonek dodamy sami (placeholdery są gotowe).
 - Pomysły na dalszy rozwój: automatyczne rozłożenie dużego zadania na kilka dni przed deadlinem (na podstawie szacunku i pojemności dni), eksport planu do kalendarza (.ics), wspólne „piekarnie” dla grup projektowych.
+
+## Licencja
+
+Projekt jest udostępniony na licencji MIT – szczegóły w pliku [LICENSE](LICENSE).
